@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ember &amp; Oak — Wood-Fire Dining</title>
+<meta name="description" content="Ember &amp; Oak is a modern wood-fire restaurant serving char-driven, seasonal cooking in an intimate, candlelit dining room.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= PRELOADER ================= -->
+<div class="preloader" id="preloader">
+  <div class="preloader-mark">E&amp;O</div>
+</div>
+
+<!-- ================= CUSTOM CURSOR EMBER ================= -->
+<div class="ember-cursor" id="emberCursor" aria-hidden="true"></div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <span class="brand-mark">E&amp;O</span>
+      <span class="brand-name">Ember <em>&amp;</em> Oak</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#testimonials" class="nav-link">Praise</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#reserve" class="btn btn-ghost nav-reserve">Reserve a Table</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= MOBILE MENU ================= -->
+<div class="mobile-menu" id="mobileMenu">
+  <nav class="mobile-links">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#menu" class="mobile-link">Menu</a>
+    <a href="#gallery" class="mobile-link">Gallery</a>
+    <a href="#testimonials" class="mobile-link">Praise</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </nav>
+  <a href="#reserve" class="btn btn-gold mobile-reserve">Reserve a Table</a>
+  <div class="mobile-meta">
+    <p>118 Kiln Street, Portland OR</p>
+    <p>Tue–Sun, 5:30pm – 11pm</p>
+  </div>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="images/hero-bg.jpg" alt="Glowing hearth light inside Ember &amp; Oak's dining room" loading="eager">
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="ember-field" id="emberField" aria-hidden="true"></div>
+
+  <div class="hero-content reveal-up">
+    <p class="eyebrow">Wood-Fire Restaurant &nbsp;·&nbsp; Portland</p>
+    <h1 class="hero-title">
+      Where <em>Fire</em><br> Meets Finesse
+    </h1>
+    <p class="hero-sub">
+      An open hearth, dry-aged cuts, and a menu that changes with the smoke.
+      Ember &amp; Oak is char-driven cooking, done with restraint.
+    </p>
+    <div class="hero-actions">
+      <a href="#reserve" class="btn btn-gold">Reserve a Table</a>
+      <a href="#menu" class="btn btn-outline">View the Menu</a>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+    <span class="scroll-line"></span>
+    <span class="scroll-word">Scroll</span>
+  </a>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+  <div class="section-inner about-grid">
+    <div class="about-media reveal-up">
+      <img src="images/about.jpg" alt="Firelit archway inside the Ember &amp; Oak dining room">
+      <div class="about-media-frame"></div>
+      <div class="about-badge">
+        <span class="about-badge-num">14</span>
+        <span class="about-badge-label">Years<br>Over the Fire</span>
+      </div>
+    </div>
+
+    <div class="about-copy">
+      <p class="eyebrow reveal-up">Our Story</p>
+      <h2 class="section-title reveal-up">A Kitchen Built<br>Around One Flame</h2>
+      <p class="body-lg reveal-up">
+        Ember &amp; Oak opened in 2011 with a single rule: everything on the menu
+        touches the hearth before it touches a plate. No gas lines, no shortcuts —
+        just oak, applewood, and the patience to let heat do the work.
+      </p>
+      <p class="body-md reveal-up">
+        Chef Mateo Reyes trained in wood-fire kitchens across Northern Spain
+        before bringing that discipline home to Portland. Today, the same
+        hearth still anchors the dining room — you can watch it burn from
+        nearly every table.
+      </p>
+      <div class="about-stats reveal-up">
+        <div class="stat">
+          <span class="stat-num">42</span>
+          <span class="stat-label">Seats, Every Night</span>
+        </div>
+        <div class="divider-v"></div>
+        <div class="stat">
+          <span class="stat-num">1</span>
+          <span class="stat-label">Open Hearth</span>
+        </div>
+        <div class="divider-v"></div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Wood-Fired Menu</span>
+        </div>
+      </div>
+      <a href="#menu" class="text-link reveal-up">Explore the Menu <span class="link-arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURED DISHES ================= -->
+<section class="menu" id="menu">
+  <div class="section-inner">
+    <div class="section-head center reveal-up">
+      <p class="eyebrow">From the Hearth</p>
+      <h2 class="section-title">Featured Dishes</h2>
+      <p class="section-desc">
+        A rotating selection shaped by the season and the fire. These six
+        define the menu right now.
+      </p>
+    </div>
+
+    <div class="dish-grid">
+      <article class="dish-card reveal-up">
+        <div class="dish-media">
+          <img src="images/dish1.jpg" alt="Charred octopus with smoked paprika oil" loading="lazy">
+          <span class="dish-tag">Signature</span>
+        </div>
+        <div class="dish-body">
+          <div class="dish-row">
+            <h3>Charred Octopus</h3>
+            <span class="dish-price">$28</span>
+          </div>
+          <p>Smoked paprika oil, confit fingerling, charred lemon.</p>
+        </div>
+      </article>
+
+      <article class="dish-card reveal-up">
+        <div class="dish-media">
+          <img src="images/dish2.jpg" alt="Oak-smoked duck breast with cherry gastrique" loading="lazy">
+        </div>
+        <div class="dish-body">
+          <div class="dish-row">
+            <h3>Oak-Smoked Duck Breast</h3>
+            <span class="dish-price">$36</span>
+          </div>
+          <p>Cherry gastrique, charred endive, duck-fat potato.</p>
+        </div>
+      </article>
+
+      <article class="dish-card reveal-up">
+        <div class="dish-media">
+          <img src="images/dish3.jpg" alt="Ember-roasted beets with whipped goat cheese" loading="lazy">
+        </div>
+        <div class="dish-body">
+          <div class="dish-row">
+            <h3>Ember-Roasted Beets</h3>
+            <span class="dish-price">$19</span>
+          </div>
+          <p>Whipped goat cheese, hazelnut, aged sherry vinegar.</p>
+        </div>
+      </article>
+
+      <article class="dish-card reveal-up">
+        <div class="dish-media">
+          <img src="images/dish4.jpg" alt="Dry-aged ribeye cooked over open flame" loading="lazy">
+          <span class="dish-tag">Chef's Pick</span>
+        </div>
+        <div class="dish-body">
+          <div class="dish-row">
+            <h3>Dry-Aged Ribeye</h3>
+            <span class="dish-price">$58</span>
+          </div>
+          <p>45-day dry-aged, bone marrow butter, charred scallion.</p>
+        </div>
+      </article>
+
+      <article class="dish-card reveal-up">
+        <div class="dish-media">
+          <img src="images/dish5.jpg" alt="Burnt honey panna cotta with toasted pistachio" loading="lazy">
+        </div>
+        <div class="dish-body">
+          <div class="dish-row">
+            <h3>Burnt Honey Panna Cotta</h3>
+            <span class="dish-price">$14</span>
+          </div>
+          <p>Toasted pistachio, smoked salt, wildflower honey.</p>
+        </div>
+      </article>
+
+      <article class="dish-card reveal-up">
+        <div class="dish-media">
+          <img src="images/dish6.jpg" alt="Wood-fired sourdough with cultured butter" loading="lazy">
+        </div>
+        <div class="dish-body">
+          <div class="dish-row">
+            <h3>Wood-Fired Sourdough</h3>
+            <span class="dish-price">$9</span>
+          </div>
+          <p>Cultured butter, charred grape, flaked sea salt.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="menu-cta reveal-up">
+      <a href="#reserve" class="btn btn-outline">Reserve to Taste the Full Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section class="why" id="why">
+  <div class="section-inner">
+    <div class="section-head center reveal-up">
+      <p class="eyebrow">The Ember &amp; Oak Difference</p>
+      <h2 class="section-title light">Why Guests Return</h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card reveal-up">
+        <div class="why-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 4c4 8-3 10-3 16a7 7 0 0 0 14 0c0-3-1-5-1-5 3 2 5 6 5 10 0 8-6.5 15-15 15S9 33 9 25c0-9 8-13 8-17 0-2-1-3-1-3s5-1 8 -1Z"/></svg>
+        </div>
+        <h3>Wood-Fire Mastery</h3>
+        <p>Every dish passes over oak and applewood — nothing on the menu comes from a gas line.</p>
+      </div>
+
+      <div class="why-card reveal-up">
+        <div class="why-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 6 L27 20 L41 21 L29 29 L34 43 L24 34 L14 43 L19 29 L7 21 L21 20 Z"/></svg>
+        </div>
+        <h3>Locally Sourced</h3>
+        <p>Produce and meat sourced within 100 miles, from farms our chefs visit themselves.</p>
+      </div>
+
+      <div class="why-card reveal-up">
+        <div class="why-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M16 6h16v14a8 8 0 0 1-16 0Z"/><path d="M24 28v10"/><path d="M16 40h16"/></svg>
+        </div>
+        <h3>Award-Winning Cellar</h3>
+        <p>A 400-label wine list built around low-intervention producers and old-world reds.</p>
+      </div>
+
+      <div class="why-card reveal-up">
+        <div class="why-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M8 40c4-14 12-22 16-22s12 8 16 22"/><circle cx="24" cy="14" r="6"/></svg>
+        </div>
+        <h3>Intimate Atmosphere</h3>
+        <p>Forty-two seats, candlelight, and a hearth you can hear crackle from the bar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="gallery" id="gallery">
+  <div class="section-inner">
+    <div class="section-head center reveal-up">
+      <p class="eyebrow">Inside the Room</p>
+      <h2 class="section-title">Gallery</h2>
+      <p class="section-desc">A look at the hearth, the room, and the details in between.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <button class="gallery-item span-2 reveal-up" data-full="images/interior.jpg" data-caption="The dining room, lit by the open hearth">
+        <img src="images/interior.jpg" alt="Ember & Oak dining room lit by the open hearth" loading="lazy">
+        <span class="gallery-overlay"><span>The Dining Room</span></span>
+      </button>
+      <button class="gallery-item reveal-up" data-full="images/gallery-1.jpg" data-caption="Archway into the private dining room">
+        <img src="images/gallery-1.jpg" alt="Archway leading into the private dining room" loading="lazy">
+        <span class="gallery-overlay"><span>The Archway</span></span>
+      </button>
+      <button class="gallery-item reveal-up" data-full="images/gallery-2.jpg" data-caption="A glass poured tableside">
+        <img src="images/gallery-2.jpg" alt="Wine glass silhouette on a candlelit table" loading="lazy">
+        <span class="gallery-overlay"><span>Tableside</span></span>
+      </button>
+      <button class="gallery-item reveal-up" data-full="images/ambience-1.jpg" data-caption="Candlelight at a two-top">
+        <img src="images/ambience-1.jpg" alt="Candlelight and a wine glass at a table for two" loading="lazy">
+        <span class="gallery-overlay"><span>Candlelight</span></span>
+      </button>
+      <button class="gallery-item reveal-up" data-full="images/gallery-4.jpg" data-caption="The bar at service">
+        <img src="images/gallery-4.jpg" alt="Bottles lit along the bar at Ember & Oak" loading="lazy">
+        <span class="gallery-overlay"><span>The Bar</span></span>
+      </button>
+      <button class="gallery-item reveal-up" data-full="images/gallery-5.jpg" data-caption="Embers rising from the hearth">
+        <img src="images/gallery-5.jpg" alt="Embers rising from the open hearth" loading="lazy">
+        <span class="gallery-overlay"><span>The Hearth</span></span>
+      </button>
+      <button class="gallery-item span-2 reveal-up" data-full="images/chef.jpg" data-caption="Chef Mateo Reyes at the hearth">
+        <img src="images/chef.jpg" alt="Silhouette of Chef Mateo Reyes at the hearth" loading="lazy">
+        <span class="gallery-overlay"><span>Chef Mateo Reyes</span></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">&times;</button>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+  <figure class="lightbox-figure">
+    <img src="" alt="" id="lightboxImg">
+    <figcaption id="lightboxCaption"></figcaption>
+  </figure>
+  <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+</div>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="testimonials" id="testimonials">
+  <div class="section-inner">
+    <div class="section-head center reveal-up">
+      <p class="eyebrow">Guest Notes</p>
+      <h2 class="section-title">What People Say</h2>
+    </div>
+
+    <div class="testimonial-track reveal-up">
+      <div class="testimonial-slides" id="testimonialSlides">
+        <div class="testimonial-slide active">
+          <p class="quote">“The ribeye alone is worth the drive, but it's the room — candlelight, the smell of oak — that makes you linger for another glass.”</p>
+          <p class="quote-author">Dana Whitfield</p>
+          <p class="quote-role">Portland Monthly</p>
+        </div>
+        <div class="testimonial-slide">
+          <p class="quote">“Every dish tastes like it earned its place on the menu. The octopus is the best I've had outside of Spain.”</p>
+          <p class="quote-author">Marcus Ionescu</p>
+          <p class="quote-role">Regular Guest</p>
+        </div>
+        <div class="testimonial-slide">
+          <p class="quote">“Service is warm without hovering, the wine list rewards curiosity, and the hearth makes the whole room feel alive.”</p>
+          <p class="quote-author">Priya Nandan</p>
+          <p class="quote-role">Eater PDX</p>
+        </div>
+      </div>
+      <div class="testimonial-dots" id="testimonialDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESERVATION CTA ================= -->
+<section class="reserve" id="reserve">
+  <div class="reserve-bg">
+    <img src="images/ambience-2.jpg" alt="Bottles lit along the bar, ambient background" loading="lazy">
+  </div>
+  <div class="reserve-inner reveal-up">
+    <p class="eyebrow">Book a Table</p>
+    <h2 class="section-title light">The Hearth Is Lit Tonight</h2>
+    <p class="reserve-sub">Tuesday through Sunday, from 5:30pm. Parties of six or more, call us directly.</p>
+    <a href="tel:+15035550142" class="btn btn-gold btn-lg">Reserve · (503) 555-0142</a>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="section-inner contact-grid">
+    <div class="contact-info reveal-up">
+      <p class="eyebrow">Find Us</p>
+      <h2 class="section-title">Visit the Hearth</h2>
+      <ul class="contact-list">
+        <li>
+          <span class="contact-label">Address</span>
+          <span>118 Kiln Street, Portland, OR 97209</span>
+        </li>
+        <li>
+          <span class="contact-label">Hours</span>
+          <span>Tue – Sun, 5:30pm – 11:00pm<br>Closed Mondays</span>
+        </li>
+        <li>
+          <span class="contact-label">Phone</span>
+          <span><a href="tel:+15035550142">(503) 555-0142</a></span>
+        </li>
+        <li>
+          <span class="contact-label">Email</span>
+          <span><a href="mailto:hello@emberandoak.com">hello@emberandoak.com</a></span>
+        </li>
+      </ul>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Yelp">YP</a>
+      </div>
+    </div>
+
+    <form class="contact-form reveal-up" id="contactForm" novalidate>
+      <p class="eyebrow">Send a Message</p>
+      <h3 class="form-title">Questions, Private Events, Feedback</h3>
+
+      <div class="field">
+        <input type="text" id="name" name="name" placeholder=" " autocomplete="name">
+        <label for="name">Full Name</label>
+        <span class="field-error" id="nameError"></span>
+      </div>
+
+      <div class="field">
+        <input type="email" id="email" name="email" placeholder=" " autocomplete="email">
+        <label for="email">Email Address</label>
+        <span class="field-error" id="emailError"></span>
+      </div>
+
+      <div class="field">
+        <input type="tel" id="phone" name="phone" placeholder=" " autocomplete="tel">
+        <label for="phone">Phone (optional)</label>
+        <span class="field-error" id="phoneError"></span>
+      </div>
+
+      <div class="field">
+        <textarea id="message" name="message" rows="4" placeholder=" "></textarea>
+        <label for="message">Message</label>
+        <span class="field-error" id="messageError"></span>
+      </div>
+
+      <button type="submit" class="btn btn-gold form-submit">
+        <span class="btn-label">Send Message</span>
+      </button>
+      <p class="form-success" id="formSuccess" role="status">Thank you — your message has been sent. We'll reply within one business day.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="section-inner footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="brand">
+        <span class="brand-mark">E&amp;O</span>
+        <span class="brand-name">Ember <em>&amp;</em> Oak</span>
+      </a>
+      <p>Wood-fire dining in the heart of Portland. Open flame, honest ingredients, forty-two seats a night.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#testimonials">Praise</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Visit</h4>
+      <a href="#contact">Contact</a>
+      <a href="#reserve">Reservations</a>
+      <a href="#">Private Events</a>
+      <a href="#">Gift Cards</a>
+    </div>
+
+    <div class="footer-col footer-newsletter">
+      <h4>Stay in the Loop</h4>
+      <p>Seasonal menus and hearth-side events, a few times a year.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email" aria-label="Email for newsletter" required>
+        <button type="submit" aria-label="Subscribe">→</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Ember &amp; Oak. All rights reserved.</p>
+    <p>Design crafted with care.</p>
+  </div>
+</footer>
+
+<!-- ================= BACK TO TOP ================= -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <span>↑</span>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
